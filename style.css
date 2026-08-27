@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(./image/ChatGPT\ Image\ Aug\ 26\,\ 2026\,\ 04_29_49\ PM.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.q1{
+
+    position: absolute;
+    top: 420px;
+    left: 30%;
+}
+.q2{
+    position: absolute;
+    top: 440px;
+    left: 60%;
+}
+.jostik1{
+    position: absolute;
+    top: 100px;
+    left: 250px;
+    background-color: rgba(128, 128, 128, 0.808);
+    padding: 10px;
+    border-radius: 5px;
+        background-color: darkgrey;
+    color: white;
+    
+}
+.jostik1 button{
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: darkgrey;
+    color: white;
+    border: 1px solid black;
+}
+.jostik2{
+    position: absolute;
+    top: 100px;
+    right: 250px;
+    background-color: rgba(128, 128, 128, 0.904);
+    padding: 10px;
+    border-radius: 5px;
+}
+.jostik2 button{
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: darkgrey;
+    color: white;
+    border: 1px solid black;
+
+}
+.jostik1 button:hover{
+    background-color: dimgray;
+}
+.jostik2 button:hover{
+    background-color: dimgray;
+}
